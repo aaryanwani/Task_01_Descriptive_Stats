@@ -13,31 +13,9 @@ Source: Google Drive folder named "2024 Facebook Political Ads"
 
 https://drive.google.com/drive/folders/1e9FnDRyA-MWt_wLQHCctS5Dw60iC87oW?usp=sharing
 
-Expected file name:
-
-```text
-fb_ads_president_scored_anon.csv
-```
-
-Do not commit the CSV. Place it at:
-
-```text
-data/fb_ads_president_scored_anon.csv
-```
-
-or pass the file path directly when running either script.
-
 ## Setup
 
 The pure-Python script needs no third-party packages. The Pandas script needs the dependency in `requirements.txt`.
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-```
-
-This project was verified with Python 3.14.3 and Pandas 3.0.2.
 
 ## Run
 
