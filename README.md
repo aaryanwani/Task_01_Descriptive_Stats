@@ -5,7 +5,7 @@ This repository completes Research Task 1: descriptive statistics with and witho
 - `pure_python_stats.py` uses only the Python standard library.
 - `pandas_stats.py` repeats the analysis with Pandas and verifies numeric results against manual formulas.
 
-The scripts summarize the dataset structure, infer column types, report missingness, compute descriptive statistics, and add campaign-focused summaries for spend, candidate mentions, and spending over time.
+The scripts systematically analyze the dataset structure, infer column types, report missingness, compute descriptive statistics, and add campaign-focused summaries for spend, candidate mentions, and spending over time.
 
 ## Dataset
 
@@ -77,7 +77,19 @@ Spending increases sharply near the end of the election cycle. October 2024 acco
 
 Candidate mentions are also concentrated. The most frequent parsed mentions are `Donald Trump` with 78,324 appearances, `Kamala Harris` with 53,239, `Joe Biden` with 24,247, `President Trump` with 22,153, and `President Biden` with 16,517.
 
+These findings highlight how political advertising spending is concentrated among a few major organizations and increases significantly closer to election dates. This reflects real campaign strategies where spending intensifies during critical periods to influence voter perception.
+
+Such patterns are important for understanding the role of money in democratic processes and can inform further analysis in political science, campaign strategy, and media transparency research.
+
 See `FINDINGS.md` for the full written analysis and `COMPARISON.md` for the reflection on pure Python versus Pandas.
+
+## Comparison Of Approaches
+
+The pure Python implementation required explicit handling of missing values, type inference, and statistical calculations such as mean, median, and standard deviation. This made the process more transparent and helped identify edge cases in the dataset, especially the bound-style fields for spend, impressions, and estimated audience size.
+
+The Pandas implementation simplified these operations using built-in functions like `describe()`, `value_counts()`, `nunique()`, and `isnull()`-style missingness checks. However, Pandas abstracts many decisions, including type inference and missing value handling, so the script still applies the same parsing rules used in the pure Python version.
+
+The results from the Pandas implementation were compared against the pure Python calculations and matched closely, confirming the correctness of both approaches. Overall, pure Python improved conceptual understanding, while Pandas improved efficiency and scalability.
 
 ## Repository Contents
 
