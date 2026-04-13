@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Assignment requirement: do not commit the dataset.
+data/*.csv
+data/*.tsv
+data/*.parquet
+outputs/
+
+.DS_Store
